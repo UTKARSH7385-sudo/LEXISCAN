@@ -1,0 +1,23 @@
+# Core
+numpy
+pandas
+scipy
+
+# NLP
+nltk
+
+# ML
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Streamlit app
+streamlit
+
+# PDF processing
+pdfplumber
+PyPDF2
+reportlab

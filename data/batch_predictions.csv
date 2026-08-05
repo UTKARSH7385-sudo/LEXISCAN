@@ -1,0 +1,21 @@
+notice_id,actual_type,predicted_type,actual_urgency,predicted_urgency,actual_penalty,predicted_penalty,is_anomaly,cluster_id
+111,Criminal,Criminal,CRITICAL,CRITICAL,5142000.0,5638000.0,False,0
+420,Civil,Civil,CRITICAL,CRITICAL,3422000.0,3314000.0,False,3
+566,Employment,Employment,MEDIUM,MEDIUM,964000.0,984000.0,False,2
+78,Civil,Civil,HIGH,HIGH,3499000.0,2866000.0,False,4
+182,Employment,Employment,LOW,LOW,872000.0,916000.0,False,3
+285,Consumer Complaint,Consumer Complaint,HIGH,HIGH,592000.0,584000.0,False,0
+11,Tax,Tax,HIGH,HIGH,4349000.0,3741000.0,False,2
+470,Employment,Employment,MEDIUM,MEDIUM,1041000.0,895000.0,False,3
+79,Civil,Civil,MEDIUM,MEDIUM,2501000.0,2573000.0,False,4
+350,Civil,Civil,HIGH,HIGH,3815000.0,3551000.0,False,4
+56,Criminal,Criminal,CRITICAL,CRITICAL,7215000.0,7345000.0,True,0
+119,Criminal,Criminal,CRITICAL,CRITICAL,4943000.0,5804000.0,False,0
+110,Regulatory,Regulatory,MEDIUM,MEDIUM,6636000.0,6998000.0,False,3
+589,Criminal,Criminal,CRITICAL,CRITICAL,9467000.0,9065000.0,False,0
+370,Tax,Tax,CRITICAL,CRITICAL,3433000.0,3507000.0,False,3
+235,Tax,Tax,CRITICAL,CRITICAL,4837000.0,4494000.0,False,3
+31,Regulatory,Regulatory,CRITICAL,CRITICAL,9271000.0,8707000.0,False,3
+213,Tax,Tax,HIGH,HIGH,3614000.0,3638000.0,False,3
+185,Employment,Employment,MEDIUM,MEDIUM,887000.0,836000.0,False,3
+87,Tax,Tax,MEDIUM,MEDIUM,3788000.0,3573000.0,False,0
