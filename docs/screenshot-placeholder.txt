@@ -1,0 +1,10 @@
+# 📸 Screenshot placeholder
+
+This folder will hold the demo screenshot for the README.
+
+**How to add yours:**
+1. Take a screenshot of the running Streamlit app (`python -m streamlit run app.py`, then Win+Shift+S)
+2. Save it as **`docs/screenshot.png`** (or `.gif` if you record a short demo)
+3. The README's image link points to `docs/screenshot.png` — it will show automatically once the file exists
+
+Once added, this placeholder file can be deleted.
